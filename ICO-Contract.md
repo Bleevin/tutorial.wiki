@@ -1,3 +1,3 @@
 1. Install Test RPC
 
-     npm install -g ethereumjs-testrpc
+    > > > > >  npm install -g ethereumjs-testrpc
